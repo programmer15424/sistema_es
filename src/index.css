@@ -1,0 +1,84 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --primary: #e94560;
+  --bg-dark: #0a0f1e;
+  --bg-card: #1e2a3a;
+  --bg-card-2: #16213e;
+  --text-light: #e0e0e0;
+  --text-muted: #8899a6;
+  --border: rgba(255,255,255,0.08);
+}
+
+body {
+  font-family: 'Inter', system-ui, sans-serif;
+  background: var(--bg-dark);
+  color: var(--text-light);
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: #0a0f1e; }
+::-webkit-scrollbar-thumb { background: #2a3a55; border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: var(--primary); }
+
+/* Bootstrap dark overrides */
+.form-control:focus,
+.form-select:focus {
+  border-color: var(--primary) !important;
+  box-shadow: 0 0 0 0.2rem rgba(233,69,96,0.2) !important;
+  background: #1e2a3a !important;
+  color: #fff !important;
+}
+
+.form-control::placeholder { color: #556070; }
+
+.form-control.is-invalid { border-color: #ff4d4d !important; }
+
+.table > :not(caption) > * > * {
+  background: transparent !important;
+  color: var(--text-light);
+}
+
+.table-hover > tbody > tr:hover > * {
+  background: rgba(255,255,255,0.04) !important;
+}
+
+.nav-link.active {
+  background: rgba(233,69,96,0.2) !important;
+  color: #fff !important;
+}
+
+.nav-link:hover {
+  background: rgba(255,255,255,0.08);
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.container {
+  animation: fadeIn 0.3s ease;
+}
+
+/* Modal backdrop */
+.modal {
+  position: fixed;
+  inset: 0;
+  z-index: 1050;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.badge { font-weight: 500; }
