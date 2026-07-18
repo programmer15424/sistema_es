@@ -38,7 +38,7 @@ export default function ParticipantList() {
       <div className="d-flex justify-content-between align-items-center mb-4">
         <div>
           <h2 className="fw-bold mb-0 text-white">👥 Participantes</h2>
-          <p className="text-muted small mb-0">{participantes.length} participantes registrados</p>
+          <p className="small mb-0" style={{ color: '#b0c4d8' }}>{participantes.length} participantes registrados</p>
         </div>
         <button
           id="btn-nuevo-participante"
@@ -74,12 +74,12 @@ export default function ParticipantList() {
             <table className="table table-hover mb-0" style={{ color: '#e0e0e0' }}>
               <thead style={{ background: 'rgba(233,69,96,0.15)' }}>
                 <tr>
-                  <th className="px-4 py-3 text-muted small fw-semibold">ID</th>
-                  <th className="px-4 py-3 text-muted small fw-semibold">Nombre</th>
-                  <th className="px-4 py-3 text-muted small fw-semibold">Correo</th>
-                  <th className="px-4 py-3 text-muted small fw-semibold">Carrera</th>
-                  <th className="px-4 py-3 text-muted small fw-semibold">Código</th>
-                  <th className="px-4 py-3 text-muted small fw-semibold">Acciones</th>
+                  <th className="px-4 py-3 small fw-semibold" style={{ color: '#9ab8d4' }}>ID</th>
+                  <th className="px-4 py-3 small fw-semibold" style={{ color: '#9ab8d4' }}>Nombre</th>
+                  <th className="px-4 py-3 small fw-semibold" style={{ color: '#9ab8d4' }}>Correo</th>
+                  <th className="px-4 py-3 small fw-semibold" style={{ color: '#9ab8d4' }}>Carrera</th>
+                  <th className="px-4 py-3 small fw-semibold" style={{ color: '#9ab8d4' }}>Código</th>
+                  <th className="px-4 py-3 small fw-semibold" style={{ color: '#9ab8d4' }}>Acciones</th>
                 </tr>
               </thead>
               <tbody>
@@ -90,10 +90,10 @@ export default function ParticipantList() {
                     onMouseEnter={(e) => (e.currentTarget.style.background = 'rgba(255,255,255,0.04)')}
                     onMouseLeave={(e) => (e.currentTarget.style.background = 'transparent')}
                   >
-                    <td className="px-4 py-3 text-muted small">#{p.id}</td>
-                    <td className="px-4 py-3 fw-semibold">{p.nombreCompleto}</td>
-                    <td className="px-4 py-3 small text-muted">{p.correoElectronico}</td>
-                    <td className="px-4 py-3 small">{p.carreraEspecialidad}</td>
+                    <td className="px-4 py-3 small" style={{ color: '#9ab8d4' }}>#{p.id}</td>
+                    <td className="px-4 py-3 fw-semibold" style={{ color: '#f0f4f8' }}>{p.nombreCompleto}</td>
+                    <td className="px-4 py-3 small" style={{ color: '#c5d9ec' }}>{p.correoElectronico}</td>
+                    <td className="px-4 py-3 small" style={{ color: '#d8eaf7' }}>{p.carreraEspecialidad}</td>
                     <td className="px-4 py-3 small">
                       <span className="badge" style={{ background: 'rgba(23,162,184,0.2)', color: '#17a2b8', borderRadius: '8px' }}>
                         {p.codigoUniversitario}

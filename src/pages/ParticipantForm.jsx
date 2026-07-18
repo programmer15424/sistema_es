@@ -101,7 +101,7 @@ export default function ParticipantForm() {
                 { id: 'input-codigo', name: 'codigoUniversitario', label: 'Código universitario *', placeholder: 'Ej: IS-2023-001', type: 'text' },
               ].map(({ id: fid, name, label, placeholder, type }) => (
                 <div key={name} className="col-12">
-                  <label className="form-label text-muted small fw-semibold">{label}</label>
+                  <label className="form-label small fw-semibold" style={{ color: '#9ab8d4' }}>{label}</label>
                   <input
                     id={fid}
                     type={type}

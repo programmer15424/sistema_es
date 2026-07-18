@@ -38,7 +38,7 @@ export default function EventCard({ evento, onDelete }) {
         <p className="card-text small text-muted mb-3" style={{ flexGrow: 1 }}>
           {evento.descripcion?.substring(0, 100)}...
         </p>
-        <div className="d-flex flex-column gap-1 mb-3" style={{ fontSize: '0.82rem', color: '#aaa' }}>
+        <div className="d-flex flex-column gap-1 mb-3" style={{ fontSize: '0.82rem', color: '#c5d9ec' }}>
           <span>📍 {evento.lugar}</span>
           <span>📅 {evento.fecha} — {evento.hora}</span>
           <span>🏷️ {evento.categoria} | 👤 Cap. {evento.capacidadMaxima}</span>

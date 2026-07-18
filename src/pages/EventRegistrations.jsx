@@ -138,11 +138,11 @@ export default function EventRegistrations() {
             <table className="table table-hover mb-0" style={{ color: '#e0e0e0' }}>
               <thead style={{ background: 'rgba(233,69,96,0.1)' }}>
                 <tr>
-                  <th className="px-4 py-3 text-muted small fw-semibold">Nombre</th>
-                  <th className="px-4 py-3 text-muted small fw-semibold">Correo</th>
-                  <th className="px-4 py-3 text-muted small fw-semibold">Carrera</th>
-                  <th className="px-4 py-3 text-muted small fw-semibold">Código</th>
-                  <th className="px-4 py-3 text-muted small fw-semibold">Acción</th>
+                  <th className="px-4 py-3 small fw-semibold" style={{ color: '#9ab8d4' }}>Nombre</th>
+                  <th className="px-4 py-3 small fw-semibold" style={{ color: '#9ab8d4' }}>Correo</th>
+                  <th className="px-4 py-3 small fw-semibold" style={{ color: '#9ab8d4' }}>Carrera</th>
+                  <th className="px-4 py-3 small fw-semibold" style={{ color: '#9ab8d4' }}>Código</th>
+                  <th className="px-4 py-3 small fw-semibold" style={{ color: '#9ab8d4' }}>Acción</th>
                 </tr>
               </thead>
               <tbody>
@@ -150,9 +150,9 @@ export default function EventRegistrations() {
                   const insc = inscripciones.find((i) => i.participanteId === p.id);
                   return (
                     <tr key={p.id} style={{ borderBottom: '1px solid rgba(255,255,255,0.05)' }}>
-                      <td className="px-4 py-3 fw-semibold">{p.nombreCompleto}</td>
-                      <td className="px-4 py-3 small text-muted">{p.correoElectronico}</td>
-                      <td className="px-4 py-3 small">{p.carreraEspecialidad}</td>
+                      <td className="px-4 py-3 fw-semibold" style={{ color: '#f0f4f8' }}>{p.nombreCompleto}</td>
+                      <td className="px-4 py-3 small" style={{ color: '#c5d9ec' }}>{p.correoElectronico}</td>
+                      <td className="px-4 py-3 small" style={{ color: '#d8eaf7' }}>{p.carreraEspecialidad}</td>
                       <td className="px-4 py-3 small">
                         <span className="badge" style={{ background: 'rgba(23,162,184,0.2)', color: '#17a2b8', borderRadius: '8px' }}>
                           {p.codigoUniversitario}

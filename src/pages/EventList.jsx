@@ -49,7 +49,7 @@ export default function EventList() {
       <div className="d-flex justify-content-between align-items-center mb-4">
         <div>
           <h2 className="fw-bold mb-0" style={{ color: '#fff' }}>📅 Eventos</h2>
-          <p className="text-muted small mb-0">{eventos.length} eventos registrados</p>
+          <p className="small mb-0" style={{ color: '#b0c4d8' }}>{eventos.length} eventos registrados</p>
         </div>
         <button
           className="btn"

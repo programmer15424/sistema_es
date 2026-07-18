@@ -36,7 +36,7 @@ export default function EventDetail() {
               <h2 className="fw-bold text-white mb-0">{evento.nombre}</h2>
               <StatusBadge status={evento.estado} />
             </div>
-            <p className="text-muted mb-4">{evento.descripcion}</p>
+            <p className="mb-4" style={{ color: '#c5d9ec' }}>{evento.descripcion}</p>
 
             <div className="row g-3 mb-4">
               {[
@@ -49,8 +49,8 @@ export default function EventDetail() {
               ].map(({ icon, label, value }) => (
                 <div key={label} className="col-md-6">
                   <div className="p-3" style={{ background: 'rgba(255,255,255,0.04)', borderRadius: '10px', border: '1px solid rgba(255,255,255,0.06)' }}>
-                    <div className="small text-muted mb-1">{icon} {label}</div>
-                    <div className="fw-semibold text-white">{value}</div>
+                    <div className="small mb-1" style={{ color: '#9ab8d4' }}>{icon} {label}</div>
+                    <div className="fw-semibold" style={{ color: '#ffffff' }}>{value}</div>
                   </div>
                 </div>
               ))}

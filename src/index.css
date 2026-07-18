@@ -11,9 +11,9 @@
   --bg-dark: #0a0f1e;
   --bg-card: #1e2a3a;
   --bg-card-2: #16213e;
-  --text-light: #e0e0e0;
-  --text-muted: #8899a6;
-  --border: rgba(255,255,255,0.08);
+  --text-light: #f0f4f8;
+  --text-muted: #b0c4d8;
+  --border: rgba(255,255,255,0.1);
 }
 
 body {
@@ -22,6 +22,16 @@ body {
   color: var(--text-light);
   min-height: 100vh;
   -webkit-font-smoothing: antialiased;
+}
+
+/* Texto general más claro */
+p, span, div, td, th, li, label, small {
+  color: inherit;
+}
+
+/* Muted text más visible */
+.text-muted {
+  color: #b0c4d8 !important;
 }
 
 /* Scrollbar */
@@ -36,30 +46,61 @@ body {
   border-color: var(--primary) !important;
   box-shadow: 0 0 0 0.2rem rgba(233,69,96,0.2) !important;
   background: #1e2a3a !important;
-  color: #fff !important;
+  color: #f0f4f8 !important;
 }
 
-.form-control::placeholder { color: #556070; }
+.form-control { color: #f0f4f8 !important; }
+.form-select { color: #f0f4f8 !important; }
+
+.form-control::placeholder { color: #7a95b0; }
 
 .form-control.is-invalid { border-color: #ff4d4d !important; }
 
 .table > :not(caption) > * > * {
   background: transparent !important;
-  color: var(--text-light);
+  color: #f0f4f8;
 }
 
 .table-hover > tbody > tr:hover > * {
-  background: rgba(255,255,255,0.04) !important;
+  background: rgba(255,255,255,0.06) !important;
+}
+
+.nav-link {
+  color: #d0e4f5 !important;
 }
 
 .nav-link.active {
-  background: rgba(233,69,96,0.2) !important;
+  background: rgba(233,69,96,0.25) !important;
   color: #fff !important;
 }
 
 .nav-link:hover {
-  background: rgba(255,255,255,0.08);
+  background: rgba(255,255,255,0.1);
+  color: #fff !important;
 }
+
+/* Inputs */
+input[type="date"],
+input[type="time"],
+input[type="number"],
+input[type="text"],
+input[type="email"],
+textarea,
+select {
+  color: #f0f4f8 !important;
+}
+
+/* Small text más legible */
+.small, small { color: #b0c4d8 !important; }
+
+/* Card text */
+.card { color: #f0f4f8; }
+.card-title { color: #ffffff !important; }
+.card-text { color: #c5d9ec !important; }
+
+/* Modal text */
+.modal-body { color: #b0c4d8; }
+.modal-title { color: #ffffff; }
 
 /* Animations */
 @keyframes fadeIn {

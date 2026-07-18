@@ -108,7 +108,7 @@ export default function EventForm() {
           <form onSubmit={handleSubmit} noValidate>
             <div className="row g-3">
               <div className="col-12">
-                <label className="form-label text-muted small fw-semibold">Nombre del evento *</label>
+                <label className="form-label small fw-semibold" style={{ color: '#9ab8d4' }}>Nombre del evento *</label>
                 <input
                   id="input-nombre"
                   className={`form-control ${errors.nombre ? 'is-invalid' : ''}`}
@@ -122,7 +122,7 @@ export default function EventForm() {
               </div>
 
               <div className="col-12">
-                <label className="form-label text-muted small fw-semibold">Descripción *</label>
+                <label className="form-label small fw-semibold" style={{ color: '#9ab8d4' }}>Descripción *</label>
                 <textarea
                   id="input-descripcion"
                   className={`form-control ${errors.descripcion ? 'is-invalid' : ''}`}

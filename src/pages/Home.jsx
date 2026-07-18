@@ -30,7 +30,7 @@ const STAT_CARD = ({ icon, label, value, color, to }) => (
       <div className="card-body p-4">
         <div className="d-flex align-items-center justify-content-between">
           <div>
-            <p className="text-muted small mb-1 fw-semibold">{label}</p>
+            <p className="small mb-1 fw-semibold" style={{ color: '#9ab8d4' }}>{label}</p>
             <h2 className="fw-bold mb-0" style={{ color }}>{value}</h2>
           </div>
           <div style={{ fontSize: '2.5rem', opacity: 0.8 }}>{icon}</div>
@@ -65,7 +65,7 @@ export default function Home() {
         <h1 className="fw-bold text-white mb-2" style={{ fontSize: '2.5rem' }}>
           Sistema de Eventos Universitarios
         </h1>
-        <p className="text-muted" style={{ fontSize: '1.1rem', maxWidth: '500px', margin: '0 auto' }}>
+        <p style={{ fontSize: '1.1rem', maxWidth: '500px', margin: '0 auto', color: '#b0c4d8' }}>
           Gestiona conferencias, talleres, seminarios y charlas especializadas desde un solo lugar.
         </p>
       </div>
@@ -115,7 +115,7 @@ export default function Home() {
               >
                 <div style={{ fontSize: '2.5rem', marginBottom: '1rem' }}>{icon}</div>
                 <h5 className="text-white fw-bold mb-2">{title}</h5>
-                <p className="text-muted small mb-0">{desc}</p>
+                <p className="small mb-0" style={{ color: '#c5d9ec' }}>{desc}</p>
               </div>
             </Link>
           </div>
